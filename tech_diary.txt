@@ -1,0 +1,19 @@
+==== Profile ====
+Name: Parveen Kumar
+Roll No: 112233
+==== Favorite Commands ====
+1. ls      → Lists files and directories
+2. cd      → Changes current directory
+3. pwd     → Shows present working directory
+4. cat     → Displays content of a file
+5. grep    → Searches for patterns in text
+==== Command Log ====
+1. ls -l
+2. pwd
+3. cd Documents
+4. mkdir test_folder
+5. cat profile.txt
+
+
+"Stay curious, keep learning, and never stop exploring Linux!"
+
